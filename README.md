@@ -1,58 +1,24 @@
-### 👋 Hi, I'm Abdurahman Almehdi Ibrahem
+# Abdurahman Ibrahem
 
-I'm a passionate **Flutter Developer** specializing in building scalable mobile applications with clean architecture. With a strong foundation in software engineering principles and a keen eye for user experience, I create robust cross-platform solutions that delight users and meet business objectives.
+Software engineer. I build mobile apps in Flutter, backends in TypeScript, and developer tools in Rust and Go. Canadian citizen, in Riyadh (GMT+3) for now, moving to Canada in February 2027.
 
-## 💫 About Me
-- 🔭 Currently working on mobile applications using Flutter and Dart
-- 🌱 Always learning about new mobile development patterns and best practices
-- 💡 Passionate about clean code, software architecture, and mobile UX
-- 🤝 Open to collaborating on innovative mobile projects
-- 📱 Experienced in both iOS and Android development
+## What I've built
 
-## 🚀 Tech Stack
+- **[Jidr](https://github.com/jidr-dev/jidr)**: Android on your Mac, rooted in a minute. A free, open-source alternative to Genymotion, written in Rust, with a desktop app, a CLI and an MCP server for AI agents. It also slims iOS simulators from about 4 GB of RAM to about 1 GB.
+- **[XPath](https://github.com/AbdurahmanAlmehdi/x-path)**: a self-hosted release tool for Flutter. Build, sign and ship iOS and Android releases to App Store Connect, Google Play, Firebase App Distribution and Shorebird from machines you own. Mac app, CLI, MCP server and remote runners.
+- **[Live Main](https://github.com/AbdurahmanAlmehdi/live-main)**: version control for coding-agent swarms on Cloudflare. On 336 tasks with 16 agents it landed all 336, against 252 for a branch-and-PR flow.
+- **Daftaar**: bookkeeping for trucking fleets, on the App Store and Google Play, used by 20 fleets.
+- **Plugins**: 9 plugins on dartpub.dev, and Swift bridges on pub.dev, including apple_foundation_flutter for Apple's Foundation Models.
 
-![Tech stack](https://skillicons.dev/icons?i=flutter,dart,swift,dotnet,cs,vscode,androidstudio,github,git,mysql,firebase,postman)
+## Work
 
-### Development
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+- **Software Engineer, OneAvant** (2026 to now): a white-label guest platform for luxury hotels. Real-time voice, video and chat, live AI translation, and a voice agent for in-room control.
+- **Software Engineer, Team Lead, Mataa** (2024 to now): customer, vendor and driver apps for e-commerce and delivery, up to 115,000 monthly active users.
 
-[![Abdurahman Ibrahem profile views](https://u8views.com/api/v1/github/profiles/56024526/views/day-week-month-total-count.svg)](https://u8views.com/github/AbdurahmanAlmehdi)
+## Stack
 
-### Architecture & Patterns
-- Clean Architecture
-- BLoC Pattern
-- Repository Pattern
-- Dependency Injection
-- SOLID Principles
+Dart and Flutter, TypeScript (React, NestJS), Rust, Go, Swift at the plugin layer, Python, PostgreSQL, Cloudflare Workers.
 
-### Development Tools & Platforms
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![RESTful APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+## Contact
 
-
-## 🐍 Contribution Graph
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jackcodetw/jackcodetw/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jackcodetw/jackcodetw/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/jackcodetw/jackcodetw/output/github-contribution-grid-snake.svg">
-</picture>
-
-## 📫 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdurahman-ibrahem)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/)
-
----
-
-
-
+abdurahman.i.work@gmail.com · [LinkedIn](https://www.linkedin.com/in/abdurahmanibrahem)
