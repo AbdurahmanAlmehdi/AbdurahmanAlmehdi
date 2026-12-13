@@ -2,8 +2,7 @@
 
 # Abdurahman Ibrahem
 
-Software engineer. I build mobile apps in Flutter, backends in TypeScript, and developer tools in Rust and Go.<br>
-Canadian citizen, in Riyadh (GMT+3) for now, moving to Canada in February 2027.
+Software engineer. I build mobile apps in Flutter, backends in TypeScript, and developer tools in Rust and Go.
 
 [LinkedIn](https://www.linkedin.com/in/abdurahmanibrahem) · [abdurahman.i.work@gmail.com](mailto:abdurahman.i.work@gmail.com)
 
