@@ -35,20 +35,6 @@ brew trust abdurahmanalmehdi/tap
 brew install --cask abdurahmanalmehdi/tap/xpath
 ```
 
-## Live Main
-
-[Version control for coding-agent swarms](https://github.com/AbdurahmanAlmehdi/live-main) on Cloudflare Workers, Durable Objects and Containers. Every agent works on a copy-on-write overlay of one shared main, through a Go FUSE filesystem that logs every read.
-
-```mermaid
-xychart-beta
-    title "336 tasks, 16 agents: tasks landed"
-    x-axis ["Live Main", "Branch and PR"]
-    y-axis "Tasks landed" 0 --> 336
-    bar [336, 252]
-```
-
-25.6 minutes instead of 79.4, and 9% of agent time wasted instead of 93%.
-
 ## More
 
 - **Daftaar**: bookkeeping for trucking fleets, used by 20 fleets. [App Store](https://apps.apple.com/app/id6789991686) · [Google Play](https://play.google.com/store/apps/details?id=ly.daftaar.app)
