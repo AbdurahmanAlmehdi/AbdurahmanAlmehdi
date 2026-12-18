@@ -44,12 +44,12 @@ brew install --cask abdurahmanalmehdi/tap/xpath
 ## Latest releases
 
 <!-- releases:start -->
+- **XPath** [v1.15.0](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.15.0) · Dec 17, 2026
 - **XPath** [v1.14.1](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.14.1) · Dec 13, 2026
 - **XPath** [v1.14.0](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.14.0) · Dec 13, 2026
 - **XPath** [v1.13.0](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.13.0) · Dec 13, 2026
 - **XPath** [v1.12.6](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.12.6) · Dec 13, 2026
 - **XPath** [v1.12.5](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.12.5) · Dec 13, 2026
-- **Jidr** [v0.11.0](https://github.com/jidr-dev/jidr/releases/tag/v0.11.0) · Dec 5, 2026
 <!-- releases:end -->
 
 <sub>Updated daily by a GitHub Action.</sub>
