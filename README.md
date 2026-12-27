@@ -44,12 +44,12 @@ brew install --cask abdurahmanalmehdi/tap/xpath
 ## Latest releases
 
 <!-- releases:start -->
-- **XPath** [v1.15.4](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.15.4) · Dec 25, 2026
-- **XPath** [v1.15.3](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.15.3) · Dec 25, 2026
-- **XPath** [v1.15.2](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.15.2) · Dec 25, 2026
-- **Jidr** [v0.13.0](https://github.com/jidr-dev/jidr/releases/tag/v0.13.0) · Dec 25, 2026
-- **XPath** [v1.15.1](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.15.1) · Dec 25, 2026
-- **Jidr** [v0.12.0](https://github.com/jidr-dev/jidr/releases/tag/v0.12.0) · Dec 23, 2026
+- **XPath** [v1.15.10](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.15.10) · Dec 27, 2026
+- **XPath** [v1.15.9](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.15.9) · Dec 27, 2026
+- **XPath** [v1.15.8](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.15.8) · Dec 27, 2026
+- **XPath** [v1.15.7](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.15.7) · Dec 27, 2026
+- **XPath** [v1.15.6](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.15.6) · Dec 27, 2026
+- **XPath** [v1.15.5](https://github.com/AbdurahmanAlmehdi/x-path/releases/tag/v1.15.5) · Dec 26, 2026
 <!-- releases:end -->
 
 <sub>Updated daily by a GitHub Action.</sub>
